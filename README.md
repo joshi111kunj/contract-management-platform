@@ -37,7 +37,7 @@ Follow the steps below to run the project locally:
 
 ```bash
 # Clone the repository
-git clone <your-github-repository-url>
+git clone https://github.com/joshi111kunj/contract-management-platform
 
 # Navigate into the project folder
 cd contract-canvas-main
@@ -52,7 +52,7 @@ npm run dev
 After running the above commands, open the browser and navigate to:
 
 ```
-http://localhost:5173
+http://localhost:8080
 ```
 
 ---
